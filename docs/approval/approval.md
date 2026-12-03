@@ -57,7 +57,7 @@ The submitted details as well as the latest comments will be shown.
 
 During the review, your record will still be restricted, and will only be visible to members of your collaboration's community, as well as the approval committee.
 
-The review can be viewed by the community's [Curators (and above)](../communities/communities.md#members-and-roles), the approval committee, and any [manually invited reviewers](../review/review.md#who-takes-part).
+The approval request can be viewed by the [**Managers and Owners**](../communities/communities.md#members-and-roles) of your community, and by the approval committee.
 
 ### 4. Create the final public record
 
@@ -65,7 +65,7 @@ After the committee approval has been granted, the record still remains restrict
 A **Report Number** is automatically generated, which uniquely identifies the approved record.
 
 A final, public version of the record still needs to be created manually.
-This can done by [Curators, Managers, and Owners](../communities/communities.md#members-and-roles) of the collaboration's community.
+This can be done by the [**Managers and Owners**](../communities/communities.md#members-and-roles) of the collaboration's community — the same people who can request the approval.
 
 To do this, simply click the **Publish** button in the workflow tracker on the record's page:
 
@@ -83,7 +83,7 @@ When you submit a record for committee approval, only the submitted version will
 **To avoid confusion, it is not recommended to create a new record version while the approval is pending.**
 
 Once the approval is completed, new record versions can still be created.
-When you create the final public record, the latest record version will be published (not necessarily the one that was approved).
+When you create the final public record, the version you publish from is used (not necessarily the one that was approved). It must be the approved version or a later one — earlier versions are rejected.
 
 ## Waiting too long for approval
 
