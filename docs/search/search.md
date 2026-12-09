@@ -82,7 +82,7 @@ You can search for one word or several words. Several words find records that co
   <figcaption>Example result for `illuminating light`.</figcaption>
 </figure>
 
-This type of search looks for the words you enter in the main parts of a record: title, creators and contributors, description, subjects, identifiers and DOI, resource type, communities, and CERN fields such as experiment, accelerator or department. You don't need to know which field a word is in. The words can come from different parts of the record. For example, `thesis Mobius` finds theses with Mobius as an author, and `CERN Education` finds records of a community with that name.
+This type of search looks for the words you enter in the most relevant fields of a record: title, creators and contributors, description, subjects, identifiers and DOI, resource type, communities, and CERN fields such as experiment, accelerator or department. You don't need to specify which field a word is in. The words can come from different parts of the record. For example, `thesis Smith` finds theses with Smith as an author, and `CERN Education` finds records of a community with that name.
 
 You can also paste a DOI or a report number as it is, for example `10.17181/CERN.ABCD.1234` or `CERN-THESIS-2021-078`.
 
@@ -206,6 +206,15 @@ Rules to remember:
 - Curly brackets `{}` mean the start or end value is not included in the range.
 - Mixed brackets such as `[}` let you include the start value and exclude the end value.
 - You can use `*` for an open-ended range.
+
+### Search for missing values
+
+You can search for records that have, or do not have, a value in a field.
+
+Examples:
+
+- `_exists_:metadata.creators`
+- `NOT _exists_:metadata.additional_titles`
 
 ### Other supported advanced syntax
 
