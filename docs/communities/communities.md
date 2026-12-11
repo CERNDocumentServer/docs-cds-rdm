@@ -35,7 +35,7 @@ Each member can have one of the following roles:
 - **Reader**: Can view all records inside the community, including restricted ones.
 - **Curator**: Can curate/review records submitted to the community and can view all records.
 - **Manager**: Can manage members and roles, can curate records, and can view all records.
-- **Owner**: Full administrative control over all aspects of the community.
+- **Owner**: Can manage all settings, and has full administrative control over the community.
 
 !!! info "Access for non-members of the community"
 
